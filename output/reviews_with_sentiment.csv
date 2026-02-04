@@ -1,0 +1,16 @@
+review_text,raw_rating,date,reviewer,sentiment_scores,neg_score,neu_score,pos_score,compound_score,sentiment_category,clean_date
+This product exceeded my expectations! Amazing quality and fast shipping.,5.0,2024-01-15,Happy Customer,"{'neg': 0.0, 'neu': 0.687, 'pos': 0.313, 'compound': 0.6239}",0.0,0.687,0.313,0.6239,Positive,2024-01-15
+"Good product, but packaging was damaged. Product itself works fine.",4.0,2024-01-14,Satisfied Buyer,"{'neg': 0.257, 'neu': 0.467, 'pos': 0.277, 'compound': -0.1779}",0.257,0.467,0.277,-0.1779,Negative,2024-01-14
+Terrible experience. Product broke after one day. Waste of money.,1.0,2024-01-13,Disappointed User,"{'neg': 0.554, 'neu': 0.446, 'pos': 0.0, 'compound': -0.8271}",0.554,0.446,0.0,-0.8271,Negative,2024-01-13
+"It's okay. Does what it's supposed to do, nothing special.",3.0,2024-01-12,Neutral Reviewer,"{'neg': 0.186, 'neu': 0.658, 'pos': 0.156, 'compound': -0.092}",0.186,0.658,0.156,-0.092,Negative,2024-01-12
+Absolutely love it! Best purchase I've made this year. Highly recommend!,5.0,2024-01-11,Enthusiastic Customer,"{'neg': 0.0, 'neu': 0.393, 'pos': 0.607, 'compound': 0.9236}",0.0,0.393,0.607,0.9236,Positive,2024-01-11
+"Product works as described, but customer service was terrible.",3.0,2024-01-10,Mixed Feelings,"{'neg': 0.342, 'neu': 0.658, 'pos': 0.0, 'compound': -0.631}",0.342,0.658,0.0,-0.631,Negative,2024-01-10
+Great value for money. Quality is excellent for this price point.,4.0,2024-01-09,Value Shopper,"{'neg': 0.0, 'neu': 0.44, 'pos': 0.56, 'compound': 0.8807}",0.0,0.44,0.56,0.8807,Positive,2024-01-09
+Not worth the hype. Overpriced and underdelivers on promises.,2.0,2024-01-08,Skeptical Buyer,"{'neg': 0.148, 'neu': 0.621, 'pos': 0.231, 'compound': 0.2344}",0.148,0.621,0.231,0.2344,Positive,2024-01-08
+Perfect! Exactly what I was looking for. Will buy again.,5.0,2024-01-07,Repeat Customer,"{'neg': 0.0, 'neu': 0.667, 'pos': 0.333, 'compound': 0.6114}",0.0,0.667,0.333,0.6114,Positive,2024-01-07
+"Average quality. You get what you pay for. Nothing more, nothing less.",3.0,2024-01-06,Realistic Reviewer,"{'neg': 0.113, 'neu': 0.887, 'pos': 0.0, 'compound': -0.1027}",0.113,0.887,0.0,-0.1027,Negative,2024-01-06
+Outstanding quality! The craftsmanship is exceptional. Worth every penny.,5.0,2024-01-05,Quality Conscious,"{'neg': 0.0, 'neu': 0.531, 'pos': 0.469, 'compound': 0.7345}",0.0,0.531,0.469,0.7345,Positive,2024-01-05
+Does the job but feels cheap. Probably won't last long.,2.0,2024-01-04,Concerned Buyer,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",0.0,1.0,0.0,0.0,Neutral,2024-01-04
+Good enough for daily use. No complaints so far.,4.0,2024-01-03,Practical User,"{'neg': 0.355, 'neu': 0.435, 'pos': 0.21, 'compound': -0.25}",0.355,0.435,0.21,-0.25,Negative,2024-01-03
+Worst purchase ever! Completely useless and expensive.,1.0,2024-01-02,Angry Customer,"{'neg': 0.6, 'neu': 0.4, 'pos': 0.0, 'compound': -0.8169}",0.6,0.4,0.0,-0.8169,Negative,2024-01-02
+Surprisingly good! I wasn't expecting much but it works great.,4.0,2024-01-01,Pleasantly Surprised,"{'neg': 0.0, 'neu': 0.387, 'pos': 0.613, 'compound': 0.8588}",0.0,0.387,0.613,0.8588,Positive,2024-01-01
